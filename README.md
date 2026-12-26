@@ -9,7 +9,7 @@
 This project performs a structured exploratory data analysis on the Titanic passenger dataset. It focuses on core Pandas workflows: inspecting schema and distributions, cleaning missing and duplicate records, engineering basic features, and summarizing survival patterns across passenger demographics.
 
 ## Files Included
-- `eda_titanic.py` (or `.ipynb`): End-to-end data loading, cleaning, aggregation, and export script.
+- `interncircle_project1.ipynb`): End-to-end data loading, cleaning, aggregation, and export script.
 - `titanic_cleaned.csv`: Cleaned dataset prepared for downstream visualization (Project 02).
 
 ## Methodology
